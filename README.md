@@ -16,7 +16,9 @@ Each `LAB DEMO` folder holds one lab: the lab manual, the work files (Excel / Py
 | [LAB DEMO 3](LAB%20DEMO%203) | Customer Segmentation with RFM Analysis & K-Means Clustering | Python (scikit-learn), Tableau | `Lab3_RFM_KMeans_Clustering.ipynb`, `Lab3_RFM_Tableau_Dashboard.twb`, `Lab3_RFM_Report_0152330122.pdf` |
 | [LAB DEMO 4](LAB%20DEMO%204) | Market Basket Analysis with the Apriori Algorithm | Python (mlxtend), Power BI | `Lab4_Market_Basket_Apriori.ipynb`, `Lab4_Market_Basket_PowerBI.pbix`, `Lab4_Market_Basket_Report_0152330122.pdf` |
 | [LAB DEMO 5](LAB%20DEMO%205) | Subscription Churn Prediction with SMOTE, Logistic Regression, XGBoost, ROC-AUC & SHAP | Python (scikit-learn, imbalanced-learn, XGBoost, SHAP) | `Lab5_Subscription_Churn_SHAP.ipynb`, `Lab5_Subscription_Churn_SHAP.html`, `Lab5_Subscription_Churn_Report_0152330122.pdf`, `plots/` |
+| [LAB DEMO 6](LAB%20DEMO%206) | 12-Month Customer Lifetime Value (BG/NBD & Gamma-Gamma) & Seasonal Demand Forecasting (Prophet) | Python (lifetimes, Prophet), Power BI | `Lab6_CLV_Prophet_Forecasting.ipynb`, `Lab6_CLV_Prophet_PowerBI_0152330122.pbix` |
+| [LAB DEMO 7](LAB%20DEMO%207) | A/B Test Power Analysis, Chi-Square & Welch's t-Test, Confidence Intervals | Python (SciPy, statsmodels), Excel | `Lab7_AB_Testing_Power_Stats.ipynb`, `Lab7_AB_Verification_0152330122.xlsx`, `Lab7_AB_Testing_Report_0152330122.pdf` |
 
 ## Running the notebooks
 
-The notebooks run in Google Colab or a local Jupyter Notebook. Each notebook installs any extra library it needs in its first cell (for example `mlxtend`, `imbalanced-learn`, `xgboost`, `shap`), and the synthetic datasets are generated inside the notebooks with a fixed random seed, so the results can be reproduced.
+The notebooks run in Google Colab or a local Jupyter Notebook. Notebooks that need extra libraries install them in the first code cell (for example `mlxtend`, `xgboost`, `shap`, `prophet`). Lab 7 uses `scipy` and `statsmodels`, which Colab already includes. All the synthetic datasets are generated inside the notebooks with a fixed random seed, so the results can be reproduced.
